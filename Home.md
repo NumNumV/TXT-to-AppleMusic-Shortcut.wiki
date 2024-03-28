@@ -31,8 +31,10 @@ _[How to transfer your Spotify playlists with this shortcut](https://github.com/
 
 2. Get a list of songs/artists in TXT format.
 
-Example:\ 
+_Example:_
+
 <img width="200" src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/4f5073fc-e6c1-49fd-b701-17a1ffc87a8a">
+
 
 3. Run the shortcut on `iOS` in Shortcut app.
 
@@ -54,7 +56,7 @@ Example:\
 
 
 6. Wait... This can take a while depending on the quantity of songs (approximately 2 seconds per song on average). \
-    --> You can monitor the progress in Apple Music by clicking on your playlist.
+    --> You can monitor the progress by opening Apple Music and clicking on your playlist.
 <img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/be84d26c-ee95-464a-b5d5-c1ceaf033555" width="220">
 
 
