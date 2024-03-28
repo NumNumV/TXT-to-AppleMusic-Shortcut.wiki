@@ -31,7 +31,7 @@ _[How to transfer your Spotify playlists with this shortcut](https://github.com/
 
 2. Get a list of songs/artists in TXT format.
 
-Sample: 
+Example:\ 
 <img width="200" src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/4f5073fc-e6c1-49fd-b701-17a1ffc87a8a">
 
 3. Run the shortcut on `iOS` in Shortcut app.
