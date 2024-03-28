@@ -16,7 +16,7 @@
 
 ### B. How to use:
 
-1. Download and add shortcut
+1. Download and open the .shortcut file and press "add shortcut".
 
 <img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/d0828eda-88c8-4fee-a474-f2d9b27b89de" width="100">
 
