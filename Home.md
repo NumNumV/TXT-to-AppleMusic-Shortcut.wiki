@@ -16,11 +16,31 @@
 
 ### B. How to use:
 
-1. Download and add shortcut
-1. Get a list of songs/artists in TXT format.
-1. Run the shortcut on `iOS`.
-1. Select your playlist or choose "create new playlist."
-1. Paste your TXT content in the input field.
+1. Download, add and run shortcut
+
+<img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/d0828eda-88c8-4fee-a474-f2d9b27b89de" width="150">
+
+2. Get a list of songs/artists in TXT format.
+
+3. Run the shortcut on `iOS` in Shortcut app.
+
+<img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/fc964625-f545-4d8d-a540-1a8e539d2cad" width="220">
+
+4. Select your playlist or choose "create new playlist."
+
+<img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/ba64aafd-8577-4733-8ada-c6e71dbe409f" width="220">
+
+ _ℹ Sometimes the option "Select existing playlist" fails to find the playlist. It is recommended to create a new playlist._
+
+5. Paste your TXT content in the input field.
+
+<img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/136777bb-7e50-4e73-be89-7c138326f83b" width="220">
+
+📌 Your original file needs to have one song/artist per line.\
+ℹ️ When pasting the TXT, you will see that for long texts, you have multiple lines in the input field. That's not a problem as your original text file contains one line per song.
+
+
+
 1. Wait... This can take a while depending on the quantity of songs (approximately 2 seconds per song on average). 
     --> You can monitor the progress in Apple Music by clicking on your playlist.
 1. Done! You will receive a notification when the playlist is finished. 
