@@ -20,11 +20,10 @@
 1. Run the shortcut on `iOS`.
 1. Select your playlist or choose "create new playlist."
 1. Paste your TXT content in the input field.
-
-Example : 
-
-1. Wait... This can take a while depending on the quantity of songs (approximately 2 seconds per song on average). --> You can monitor the progress in Apple Music by clicking on your playlist.
-1. Done! You will receive a notification when the playlist is finished. --> Review the report to see which songs were successfully transferred.
+1. Wait... This can take a while depending on the quantity of songs (approximately 2 seconds per song on average). 
+    --> You can monitor the progress in Apple Music by clicking on your playlist.
+1. Done! You will receive a notification when the playlist is finished. 
+    --> Review the report to see which songs were successfully transferred.
 
 ### C. Limitations:
 * Avoid adding more than `1000 songs` at once (waiting time will be very high).
