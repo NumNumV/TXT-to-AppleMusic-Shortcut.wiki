@@ -8,7 +8,7 @@ This repository is about an Apple shortcut that converts a TXT file/text into an
 
 
 Read also:
-_How to transfer your Spotify playlists with this shortcut_
+_[How to transfer your Spotify playlists with this shortcut](https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/wiki/Transfer-Spotify-playlist-to-Apple-Music-playlist)_
 
 
 ***
