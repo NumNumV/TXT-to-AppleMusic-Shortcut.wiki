@@ -10,6 +10,10 @@ This repository is about an Apple shortcut that converts a TXT file/text into an
 Read also:
 _[How to transfer your Spotify playlists with this shortcut](https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/wiki/Transfer-your-Spotify-playlists-to-Apple-Music-with-this-shortcut)_
 
+Video tutorial:
+_[🔗Link here](https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/dd06aee8-9ddf-47db-be05-c41ae21aaf16)_
+
+
 
 ***
 
