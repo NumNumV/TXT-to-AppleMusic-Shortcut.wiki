@@ -14,6 +14,9 @@
 * Apple Music App installed with a premium subscription
 * List of songs in TXT format
 
+
+***
+
 ### B. How to use:
 
 1. Download and open the .shortcut file and press "add shortcut".
@@ -55,9 +58,14 @@
 
 
 
+***
+
 ### C. Limitations:
 * Avoid adding more than `1000 songs` at once (waiting time will be very high).
 * Avoid using special characters in the inputs (as the failure rate will increase).
+
+
+***
 
 ### D. Success rates:
 * Based on a good quality file of 1000 songs/artists: 93% success, 3% fail, 4% false positive (wrong song added).
