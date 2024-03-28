@@ -1,0 +1,1 @@
+**# How to transfer your Spotify playlist to an Apple Music playlist with this shortcut**
