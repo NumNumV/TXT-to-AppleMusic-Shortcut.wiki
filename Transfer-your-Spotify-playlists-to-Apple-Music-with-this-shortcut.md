@@ -3,7 +3,7 @@
 - This shortcut can be used to transfer any kind of TXT file to Apple Music. 
 - If you find a way to export your playlist in TXT with other services (like _Deezer, Soundcloud, Tidal..._), **it will also work !**
 
-`ℹ️ This process requires Excel and some external tools. It could surely be optimized to be faster (if you find an easier way filter and concatenate the CSV file). However, it is FREE and UNLIMITED!`
+`ℹ️ This process requires Excel and some external tools. It could surely be optimized to be faster (if you find an easier way filter and concatenate the CSV file). **However, it is FREE and UNLIMITED!**`
 
 
 ## Tutorial: 
