@@ -1,8 +1,10 @@
 # **Complete shortcut tutorial**
 
-### This repository is about an Apple shortcut that converts a TXT file/text into an Apple Music Playlist.
-
 `DISCLAIMER: USE AT YOUR OWN RISK. RESULTS DEPEND ON THE QUALITY OF THE TEXT INPUT. THERE IS NO WARRANTY ON RESULTS, AND ERRORS CAN OCCUR.`
+
+This repository is about an Apple shortcut that converts a TXT file/text into an Apple Music Playlist.
+
+
 
 
 Read also:
