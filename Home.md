@@ -37,14 +37,23 @@
 <img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/136777bb-7e50-4e73-be89-7c138326f83b" width="220">
 
 📌 Your original file needs to have one song/artist per line.\
-ℹ️ When pasting the TXT, you will see that for long texts, you have multiple lines in the input field. That's not a problem as your original text file contains one line per song.
+ℹ️ When pasting the TXT, you will see that for long texts, you have multiple lines in the input field. That's not a problem as your original text file contains one line per song. 
 
 
 
-1. Wait... This can take a while depending on the quantity of songs (approximately 2 seconds per song on average). 
+6. Wait... This can take a while depending on the quantity of songs (approximately 2 seconds per song on average). \
     --> You can monitor the progress in Apple Music by clicking on your playlist.
-1. Done! You will receive a notification when the playlist is finished. 
+<img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/be84d26c-ee95-464a-b5d5-c1ceaf033555" width="220">
+
+
+7. Done! You will receive a notification when the playlist is finished. \
     --> Review the report to see which songs were successfully transferred.
+<img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/7e57653c-b423-4947-b3d4-bd05edf9c89b" width="220">
+<img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/a7c58c72-d414-4f13-b7e9-130f1e8f5c1f" width="256">
+<img src="https://github.com/NumNumV/TXT-to-AppleMusic-Shortcut/assets/75941535/ad4e73ea-56ee-4a47-94c1-2384de45f3f3" width="113">
+
+
+
 
 ### C. Limitations:
 * Avoid adding more than `1000 songs` at once (waiting time will be very high).
