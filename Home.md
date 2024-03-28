@@ -10,7 +10,7 @@
 
 
 ### A. Needed:
-* iOS device that supports shortcuts
+* iOS or MacOS device that supports shortcuts
 * Apple Music App installed with a premium subscription
 * List of songs in TXT format
 
