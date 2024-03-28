@@ -16,6 +16,7 @@
 
 ### B. How to use:
 
+1. Download and add shortcut
 1. Get a list of songs/artists in TXT format.
 1. Run the shortcut on `iOS`.
 1. Select your playlist or choose "create new playlist."
